@@ -162,8 +162,23 @@ Si estás cerrando una etapa este invierno, esta historia es para ti.
 <section class="pieza" data-id="Reel fábula con tu voz">
  <div class="tipo">REEL · DOMINGO 27 · 1:42 · CON TU VOZ</div>
  <h2>El árbol que no quería perder sus hojas, leído por ti</h2>
- <p class="nota"><b>Nuevo:</b> tu audio de esta tarde montado en el reel. Cada frase sale en pantalla justo cuando la dices, y el título suena mientras aparece. He limpiado el audio con un toque suave (sin chasquidos ni saturación) y los subtítulos dicen exactamente lo que lees, cortados en tus pausas. La música va muy baja por debajo. Compáralo con la versión de arriba y dinos cuál te gusta más.</p>
- <video src="video/fabula-voz.mp4?v=3" poster="img/p-fabula.jpg?v=2" controls playsinline preload="none"></video>
+ <p class="nota"><b>Nuevo:</b> tu audio de esta tarde montado en el reel, en dos versiones para que compares cómo suena tu voz. Debajo tienes también tu audio tal cual llegó, sin tocar. Al darle al play en uno, los demás se paran solos.</p>
+ <div class="comp" style="display:flex;flex-wrap:wrap;gap:22px;justify-content:center;margin-top:14px">
+  <div style="flex:1 1 280px;max-width:340px;text-align:center">
+   <p style="margin:0 0 4px"><b>Versión A</b></p>
+   <p class="nota" style="margin:0 0 10px">Limpieza más fuerte: voz más pegada y brillante. Subtítulos con el texto original.</p>
+   <video src="video/fabula-voz-a.mp4?v=1" poster="img/p-fabula.jpg?v=2" controls playsinline preload="none"></video>
+  </div>
+  <div style="flex:1 1 280px;max-width:340px;text-align:center">
+   <p style="margin:0 0 4px"><b>Versión B</b></p>
+   <p class="nota" style="margin:0 0 10px">Limpieza suave: voz más natural. Subtítulos tal y como lo lees, cortados en tus pausas.</p>
+   <video src="video/fabula-voz.mp4?v=3" poster="img/p-fabula.jpg?v=2" controls playsinline preload="none"></video>
+  </div>
+ </div>
+ <div style="max-width:420px;margin:20px auto 0;text-align:center">
+  <p style="margin:0 0 6px"><b>Tu audio original</b></p>
+  <audio src="audio/voz-original.m4a?v=1" controls preload="none" style="width:100%"></audio>
+ </div>
  <div class="op"></div>
 </section>
 
@@ -270,5 +285,6 @@ No se trata de destruir la identidad, sino de reconocer que somos algo más ampl
   });
 })();
 </script>
+<script>/*pausarOtros*/(()=>{const m=[...document.querySelectorAll("video,audio")];m.forEach(x=>x.addEventListener("play",()=>m.forEach(y=>y!==x&&y.pause())))})()</script>
 </body>
 </html>
